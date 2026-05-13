@@ -46,7 +46,6 @@ public class ExportService : IExportService
         }
         catch (Exception ex)
         {
-            // У реальному проекті тут мав би бути логгер
             System.Diagnostics.Debug.WriteLine($"Export error: {ex.Message}");
             return false;
         }
@@ -59,17 +58,17 @@ public class ExportService : IExportService
             var notes = _noteService.GetAllNotes().ToList();
             var csv = new StringBuilder();
 
-            // Header
             csv.AppendLine("Id;Title;Category;Status;CreatedAt;UpdatedAt;ContentPreview");
 
             foreach (var note in notes)
             {
                 var categoryName = note.Category?.Name ?? "None";
-                var contentPreview = note.Content.Length > 50 
-                    ? note.Content.Substring(0, 50).Replace("\n", " ").Replace(";", ",") 
-                    : note.Content.Replace("\n", " ").Replace(";", ",");
+                
+                var title = EscapeCsvField(note.Title);
+                var category = EscapeCsvField(categoryName);
+                var content = EscapeCsvField(note.Content);
 
-                csv.AppendLine($"{note.Id};{note.Title};{categoryName};{note.Status};{note.CreatedAt:o};{note.UpdatedAt:o};{contentPreview}");
+                csv.AppendLine($"{note.Id};{title};{category};{note.Status};{note.CreatedAt:o};{note.UpdatedAt:o};{content}");
             }
 
             await File.WriteAllTextAsync(filePath, csv.ToString(), Encoding.UTF8);
@@ -80,5 +79,19 @@ public class ExportService : IExportService
             System.Diagnostics.Debug.WriteLine($"CSV Export error: {ex.Message}");
             return false;
         }
+    }
+
+    private string EscapeCsvField(string field)
+    {
+        if (string.IsNullOrEmpty(field)) return string.Empty;
+
+        // Якщо поле містить роздільник, лапки або перенос рядка, його треба екранувати
+        if (field.Contains(";") || field.Contains("\"") || field.Contains("\n") || field.Contains("\r"))
+        {
+            // Подвоюємо лапки та обгортаємо поле в лапки
+            return $"\"{field.Replace("\"", "\"\"")}\"";
+        }
+
+        return field;
     }
 }
