@@ -27,10 +27,11 @@ public partial class App : Application
         var noteService = new NoteService(noteRepository, reminderRepository);
         var notificationService = new NotificationService(reminderService, notifier);
         var statisticsService = new StatisticsService(noteService);
+        var exportService = new ExportService(noteService, categoryService);
 
         var mainViewModel = new MainViewModel(noteService, categoryService, notificationService);
 
-        var mainWindow = new MainWindow(mainViewModel, noteService, categoryService, reminderService, statisticsService);
+        var mainWindow = new MainWindow(mainViewModel, noteService, categoryService, reminderService, statisticsService, exportService);
         mainWindow.Show();
     }
 }
