@@ -1,4 +1,4 @@
-ReminderNotebook
+Електронний записник з нагадуваннями
 
 ReminderNotebook — це десктопний додаток для Windows (WPF), призначений для створення нотаток, керування категоріями та налаштування нагадувань (одноразових та періодичних). Проєкт розроблений з дотриманням принципів чистого коду, патернів проєктування та архітектури MVVM.
 
@@ -11,6 +11,8 @@ ReminderNotebook — це десктопний додаток для Windows (WP
   - Одноразові та повторювані нагадування (щодня, щотижня, щомісяця).
   - Спливаючі сповіщення (Pop-up) при спрацюванні.
 - Пошук та фільтрація: Швидкий пошук за текстом та фільтрація нотаток за категоріями.
+- Статистика: Перегляд аналітики щодо кількості нотаток, виконаних завдань та прогресу.
+- Експорт даних: Можливість експорту нотаток та категорій у формати JSON та CSV.
 - Автоматичне збереження: Використання бази даних SQLite для надійного зберігання даних.
 
 Запуск проєкту локально
@@ -34,8 +36,8 @@ Programming Principles
 
 У проєкті дотримано наступні принципи програмування:
 
-1.  SRP (Single Responsibility Principle): Кожен клас має одну зону відповідальності. Наприклад, [CategoryService.cs](ReminderNotebook/Services/CategoryService.cs) відповідає лише за бізнес-логіку категорій, а [CategoryRepository.cs](ReminderNotebook/Repositories/CategoryRepository.cs) — за взаємодію з БД.
-2.  DIP (Dependency Inversion Principle): Високорівневі модулі (ViewModels) залежать від абстракцій (інтерфейсів), а не від конкретних реалізацій. Див. [MainViewModel.cs](ReminderNotebook/ViewModels/MainViewModel.cs).
+1.  SRP (Single Responsibility Principle): Кожен клас має одну зону відповідальності. Наприклад, [CategoryService.cs](ReminderNotebook/Services/CategoryService.cs) відповідає за бізнес-логіку категорій, [StatisticsService.cs](ReminderNotebook/Services/StatisticsService.cs) — за розрахунок показників, а [ExportService.cs](ReminderNotebook/Services/ExportService.cs) — за формування файлів експорту.
+2.  DIP (Dependency Inversion Principle): Високорівневі модулі залежать від абстракцій (інтерфейсів), а не від конкретних реалізацій. Це дозволяє легко змінювати спосіб зберігання або формат експорту без зміни UI-логіки. Див. [IExportService.cs](ReminderNotebook/Services/Interfaces/IExportService.cs).
 3.  DRY (Don't Repeat Yourself): Спільна логіка винесена у базові класи ([BaseViewModel.cs](ReminderNotebook/ViewModels/BaseViewModel.cs)) та допоміжні методи ([RelayCommand.cs](ReminderNotebook/Helpers/RelayCommand.cs)).
 4.  SoC (Separation of Concerns): Чіткий поділ на рівні представлення (Views), логіки (ViewModels), бізнес-правил (Services) та даних (Models).
 5.  KISS (Keep It Simple, Stupid): Використання простої та надійної бібліотеки `Microsoft.Data.Sqlite` для роботи з даними без надмірних абстракцій ORM.
@@ -75,3 +77,4 @@ Refactoring Techniques
 
 Загальна кількість рядків C# коду (без урахування розмітки XAML, конфігів та стилів): >2000 рядків.
 Команда для перевірки: `Get-ChildItem -Recurse -Filter *.cs | Get-Content | Measure-Object -Line`
+easure-Object -Line`
