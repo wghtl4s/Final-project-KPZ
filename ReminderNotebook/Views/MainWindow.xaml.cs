@@ -12,13 +12,15 @@ public partial class MainWindow : Window
     private readonly ICategoryService _categoryService;
     private readonly IReminderService _reminderService;
     private readonly IStatisticsService _statisticsService;
+    private readonly IExportService _exportService;
 
     public MainWindow(
         MainViewModel viewModel,
         INoteService noteService,
         ICategoryService categoryService,
         IReminderService reminderService,
-        IStatisticsService statisticsService)
+        IStatisticsService statisticsService,
+        IExportService exportService)
     {
         InitializeComponent();
 
@@ -27,6 +29,7 @@ public partial class MainWindow : Window
         _categoryService = categoryService;
         _reminderService = reminderService;
         _statisticsService = statisticsService;
+        _exportService = exportService;
 
         DataContext = _viewModel;
     }
@@ -75,7 +78,7 @@ public partial class MainWindow : Window
     private void OnStatisticsClick(object sender, RoutedEventArgs e)
     {
         var viewModel = new StatisticsViewModel(_statisticsService);
-        var window = new StatisticsWindow(viewModel);
+        var window = new StatisticsWindow(viewModel, _exportService);
         window.Owner = this;
         window.ShowDialog();
     }
