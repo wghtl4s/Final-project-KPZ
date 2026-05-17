@@ -12,20 +12,26 @@ public class StatisticsService : IStatisticsService
         _noteService = noteService;
     }
 
-    public StatisticsResult GetStatistics()
-    {
-        var notes = _noteService.GetAllNotes().ToList();
-        
-        var total = notes.Count;
-        if (total == 0)
-            return new StatisticsResult(0, 0, 0, 0);
+  public StatisticsResult GetStatistics()
+{
+    var notes = _noteService.GetAllNotes().ToList();
 
-        var completed = notes.Count(n => n.Status == NoteStatus.Archived || 
-                                        (n.Status == NoteStatus.Active && n.Reminders.Any() && n.Reminders.All(r => r.IsTriggered)));
-        
-        var pending = total - completed;
-        var percentage = (double)completed / total * 100;
+    var total = notes.Count;
+    if (total == 0)
+        return new StatisticsResult(0, 0, 0, 0);
 
-        return new StatisticsResult(total, completed, pending, percentage);
-    }
+    var completed = notes.Count(IsCompleted);
+    var pending    = total - completed;
+    var percentage = (double)completed / total * 100;
+
+    return new StatisticsResult(total, completed, pending, percentage);
 }
+
+// Нотатка вважається виконаною якщо:
+// — вона архівована, АБО
+// — вона активна і всі її нагадування вже спрацювали
+private static bool IsCompleted(Note note) =>
+    note.Status == NoteStatus.Archived ||
+    (note.Status == NoteStatus.Active &&
+     note.Reminders.Any() &&
+     note.Reminders.All(r => r.IsTriggered));
