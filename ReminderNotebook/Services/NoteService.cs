@@ -1,4 +1,7 @@
-﻿using ReminderNotebook.Factories;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using ReminderNotebook.Factories;
 using ReminderNotebook.Models;
 using ReminderNotebook.Repositories.Interfaces;
 using ReminderNotebook.Services.Interfaces;
@@ -15,29 +18,27 @@ public class NoteService : INoteService
         _noteRepository = noteRepository;
         _reminderRepository = reminderRepository;
     }
-
-    public IEnumerable<Note> GetAllNotes()
+    private IEnumerable<Note> ProcessAndLoadReminders(IEnumerable<Note> notes)
     {
-        var notes = _noteRepository.GetAll().ToList();
-        LoadRemindersForNotes(notes);
-        return notes;
+        var notesList = notes.ToList();
+
+        LoadRemindersForNotes(notesList);
+
+        return notesList;
     }
 
-    public IEnumerable<Note> GetNotesByCategory(int categoryId)
-    {
-        var notes = _noteRepository.GetByCategory(categoryId).ToList();
-        LoadRemindersForNotes(notes);
-        return notes;
-    }
+    public IEnumerable<Note> GetAllNotes() =>
+        ProcessAndLoadReminders(_noteRepository.GetAll());
+
+    public IEnumerable<Note> GetNotesByCategory(int categoryId) =>
+        ProcessAndLoadReminders(_noteRepository.GetByCategory(categoryId));
 
     public IEnumerable<Note> SearchNotes(string query)
     {
         if (string.IsNullOrWhiteSpace(query))
             return GetAllNotes();
 
-        var notes = _noteRepository.Search(query).ToList();
-        LoadRemindersForNotes(notes);
-        return notes;
+        return ProcessAndLoadReminders(_noteRepository.Search(query));
     }
 
     public Note? GetNoteById(int id)
