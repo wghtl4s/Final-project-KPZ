@@ -1,0 +1,682 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\statisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\statisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\views\\categorymanagerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\views\\categorymanagerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\viewmodels\\reminderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\viewmodels\\reminderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\viewmodels\\noteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\viewmodels\\noteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\viewmodels\\categoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\interfaces\\istatisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\interfaces\\istatisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\interfaces\\ireminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\interfaces\\ireminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\interfaces\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\interfaces\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\interfaces\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\interfaces\\iexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\interfaces\\iexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\repositories\\reminderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\repositories\\reminderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\repositories\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\repositories\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\repositories\\interfaces\\ireminderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\repositories\\interfaces\\ireminderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\repositories\\interfaces\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\repositories\\interfaces\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\observers\\remindernotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\observers\\remindernotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\observers\\ireminderobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\observers\\ireminderobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\models\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\models\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\models\\notestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\models\\notestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\helpers\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\helpers\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\helpers\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\factories\\reminderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\factories\\reminderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\factories\\notefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\factories\\notefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\converters\\statustocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\converters\\statustocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\converters\\datetimeformatconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\converters\\datetimeformatconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|d:\\source\\repos\\final-project-kpz_byloky1280\\remindernotebook\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12FF4CAD-975B-4CDB-A9DD-1B033ED7BA96}|ReminderNotebook\\ReminderNotebook.csproj|solutionrelative:remindernotebook\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryManagerWindow.xaml",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Views\\CategoryManagerWindow.xaml",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Views\\CategoryManagerWindow.xaml",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Views\\CategoryManagerWindow.xaml",
+              "RelativeToolTip": "ReminderNotebook\\Views\\CategoryManagerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T06:37:12.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatisticsViewModel.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\ViewModels\\StatisticsViewModel.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeToolTip": "ReminderNotebook\\ViewModels\\StatisticsViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:37:00.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReminderViewModel.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\ReminderViewModel.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\ViewModels\\ReminderViewModel.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\ReminderViewModel.cs",
+              "RelativeToolTip": "ReminderNotebook\\ViewModels\\ReminderViewModel.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAowG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:36:18.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NoteViewModel.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\NoteViewModel.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\ViewModels\\NoteViewModel.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\NoteViewModel.cs",
+              "RelativeToolTip": "ReminderNotebook\\ViewModels\\NoteViewModel.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAowG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:36:11.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ReminderNotebook\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAgwKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:36:06.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryViewModel.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\CategoryViewModel.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\ViewModels\\CategoryViewModel.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\CategoryViewModel.cs",
+              "RelativeToolTip": "ReminderNotebook\\ViewModels\\CategoryViewModel.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:52.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "ReminderNotebook\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:47.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatisticsService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\StatisticsService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\StatisticsService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\StatisticsService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\StatisticsService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:37.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReminderService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\ReminderService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\ReminderService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\ReminderService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\ReminderService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA3wE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:30.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\NotificationService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\NotificationService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\NotificationService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:24.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NoteService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\NoteService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\NoteService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\NoteService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\NoteService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:19.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExportService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\ExportService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\ExportService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\ExportService.cs*",
+              "RelativeToolTip": "ReminderNotebook\\Services\\ExportService.cs*",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:10.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\CategoryService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\CategoryService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\CategoryService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:35:04.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IStatisticsService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\IStatisticsService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\Interfaces\\IStatisticsService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\IStatisticsService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\Interfaces\\IStatisticsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:55.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IReminderService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\IReminderService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\Interfaces\\IReminderService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\IReminderService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\Interfaces\\IReminderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:50.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\INotificationService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\Interfaces\\INotificationService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\INotificationService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\Interfaces\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:46.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "INoteService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\INoteService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\Interfaces\\INoteService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\INoteService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\Interfaces\\INoteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:38.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IExportService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\IExportService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\Interfaces\\IExportService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\IExportService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\Interfaces\\IExportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:33.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "ReminderNotebook\\Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:27.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReminderRepository.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\ReminderRepository.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Repositories\\ReminderRepository.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\ReminderRepository.cs",
+              "RelativeToolTip": "ReminderNotebook\\Repositories\\ReminderRepository.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:17.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NoteRepository.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\NoteRepository.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Repositories\\NoteRepository.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\NoteRepository.cs",
+              "RelativeToolTip": "ReminderNotebook\\Repositories\\NoteRepository.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAQwLMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:09.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "ReminderNotebook\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:34:03.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IReminderRepository.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\Interfaces\\IReminderRepository.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Repositories\\Interfaces\\IReminderRepository.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\Interfaces\\IReminderRepository.cs",
+              "RelativeToolTip": "ReminderNotebook\\Repositories\\Interfaces\\IReminderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:57.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "INoteRepository.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\Interfaces\\INoteRepository.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Repositories\\Interfaces\\INoteRepository.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\Interfaces\\INoteRepository.cs",
+              "RelativeToolTip": "ReminderNotebook\\Repositories\\Interfaces\\INoteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:51.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "ReminderNotebook\\Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:44.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IReminderObserver.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Observers\\IReminderObserver.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Observers\\IReminderObserver.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Observers\\IReminderObserver.cs",
+              "RelativeToolTip": "ReminderNotebook\\Observers\\IReminderObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:31.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReminderNotifier.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Observers\\ReminderNotifier.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Observers\\ReminderNotifier.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Observers\\ReminderNotifier.cs",
+              "RelativeToolTip": "ReminderNotebook\\Observers\\ReminderNotifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:30.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Reminder.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\Reminder.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Models\\Reminder.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\Reminder.cs",
+              "RelativeToolTip": "ReminderNotebook\\Models\\Reminder.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:22.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NoteStatus.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\NoteStatus.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Models\\NoteStatus.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\NoteStatus.cs",
+              "RelativeToolTip": "ReminderNotebook\\Models\\NoteStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:18.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Note.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Models\\Note.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\Note.cs",
+              "RelativeToolTip": "ReminderNotebook\\Models\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:13.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Models\\Category.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Models\\Category.cs",
+              "RelativeToolTip": "ReminderNotebook\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:07.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Helpers\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Helpers\\ValidationHelper.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Helpers\\ValidationHelper.cs",
+              "RelativeToolTip": "ReminderNotebook\\Helpers\\ValidationHelper.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:33:00.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Helpers\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Helpers\\RelayCommand.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Helpers\\RelayCommand.cs",
+              "RelativeToolTip": "ReminderNotebook\\Helpers\\RelayCommand.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:32:48.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ReminderFactory.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Factories\\ReminderFactory.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Factories\\ReminderFactory.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Factories\\ReminderFactory.cs",
+              "RelativeToolTip": "ReminderNotebook\\Factories\\ReminderFactory.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:32:39.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NoteFactory.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Factories\\NoteFactory.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Factories\\NoteFactory.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Factories\\NoteFactory.cs",
+              "RelativeToolTip": "ReminderNotebook\\Factories\\NoteFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:32:33.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Data\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Data\\DatabaseContext.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Data\\DatabaseContext.cs",
+              "RelativeToolTip": "ReminderNotebook\\Data\\DatabaseContext.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:32:26.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "StatusToColorConverter.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Converters\\StatusToColorConverter.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Converters\\StatusToColorConverter.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Converters\\StatusToColorConverter.cs",
+              "RelativeToolTip": "ReminderNotebook\\Converters\\StatusToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:32:16.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DateTimeFormatConverter.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Converters\\DateTimeFormatConverter.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Converters\\DateTimeFormatConverter.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Converters\\DateTimeFormatConverter.cs",
+              "RelativeToolTip": "ReminderNotebook\\Converters\\DateTimeFormatConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:32:11.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BoolToVisibilityConverter.cs",
+              "DocumentMoniker": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "ReminderNotebook\\Converters\\BoolToVisibilityConverter.cs",
+              "ToolTip": "D:\\source\\repos\\Final-project-KPZ_ByLoky1280\\ReminderNotebook\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeToolTip": "ReminderNotebook\\Converters\\BoolToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T06:31:56.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
