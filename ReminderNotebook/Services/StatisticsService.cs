@@ -1,3 +1,5 @@
+using System;
+using System.Linq;
 using ReminderNotebook.Models;
 using ReminderNotebook.Services.Interfaces;
 
@@ -12,19 +14,35 @@ public class StatisticsService : IStatisticsService
         _noteService = noteService;
     }
 
-  public StatisticsResult GetStatistics()
-{
-    var notes = _noteService.GetAllNotes().ToList();
+    public StatisticsResult GetStatistics()
+    {
+        var notes = _noteService.GetAllNotes().ToList();
+        var total = notes.Count;
 
-    var total = notes.Count;
-    if (total == 0)
-        return new StatisticsResult(0, 0, 0, 0);
+       
+        var completed = notes.Count(IsNoteCompleted);
+        var pending = total - completed;
+        
+       
+        var percentage = total > 0 ? (double)completed / total * 100 : 0;
 
-    var completed = notes.Count(IsCompleted);
-    var pending    = total - completed;
-    var percentage = (double)completed / total * 100;
+        return new StatisticsResult(total, completed, pending, percentage);
+    }
 
-    return new StatisticsResult(total, completed, pending, percentage);
+   
+    private bool IsNoteCompleted(Note note)
+    {
+        if (note.Status == NoteStatus.Archived)
+            return true;
+
+        if (note.Status == NoteStatus.Active)
+        {
+          
+            return note.Reminders.Any() && note.Reminders.All(r => r.IsTriggered);
+        }
+
+        return false;
+    }
 }
 
 // Нотатка вважається виконаною якщо:
